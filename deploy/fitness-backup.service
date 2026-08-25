@@ -1,0 +1,10 @@
+[Unit]
+Description=Back up MyLife database
+After=mysql.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/fitness-backup
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7

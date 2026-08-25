@@ -1,0 +1,48 @@
+# IDE and local machine settings
+.idea/
+.vscode/
+**/local.properties
+
+# Build outputs and caches
+**/.gradle/
+**/.kotlin/
+**/build/
+**/target/
+*.log
+*.err.log
+*.err
+
+# Signing credentials and local environment
+**/keystore.properties
+**/keystore/
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+
+# Binary packages and reverse-engineering artifacts
+*.apk
+*.dex
+/.apk-inspect/
+/.muscle-src/
+/vivo-assistant-dex/
+/vivo-health-dex/
+
+# Local previews, device captures, and scratch files
+/.preview/
+/.extract-body-data.js
+/.make-preview*.js
+/.tsc-out.txt
+/install*.xml
+/mylife-*.xml
+/health-connect-screen.png
+/install-screen*.png
+/mylife-*.png
+/vivo-*-screen.png
+/vivo-auth-request.png
+/wger_api.json
+
+# Local databases and private submission paperwork
+/data/
+/soft-copyright/

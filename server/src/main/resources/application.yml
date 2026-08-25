@@ -1,0 +1,41 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: fitness-server
+  # Development must be opted into explicitly with SPRING_PROFILES_ACTIVE=dev.
+  profiles:
+    default: prod
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+jwt:
+  # Production must provide a strong random value. The dev profile supplies a local-only fallback.
+  secret: ${JWT_SECRET:}
+  expire-days: 30
+
+security:
+  rate-limit:
+    login-per-minute: ${LOGIN_RATE_LIMIT:10}
+    share-per-minute: ${SHARE_RATE_LIMIT:60}
